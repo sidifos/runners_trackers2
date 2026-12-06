@@ -15877,7 +15877,7 @@
     "tokens trading at 20x+ volume/liquidity fail 78% of the time vs 56% baseline (worse), median outcome -66% over 134 calls",
     "tokens with under $60k liquidity fail 70% of the time vs 56% baseline (worse), median outcome -44% over 141 calls"
   ],
-  "reviews": 197,
+  "reviews": 198,
   "suggested_config": {
     "min_age_hours": {
       "from": 3,
@@ -15895,7 +15895,7 @@
       "why": "tokens with under $60k liquidity fail 70% of the time vs 56% baseline (worse), median outcome -44% over 141 calls"
     }
   },
-  "updated_at": "2026-12-06T01:32:19.646883+00:00",
+  "updated_at": "2026-12-06T15:15:29.504523+00:00",
   "scorecard": {
     "reviewed": 120,
     "good": 21,
