@@ -1,10 +1,10 @@
 {
   "weights": {
-    "momentum": 0.0485,
-    "volume": 0.0485,
-    "liquidity": 0.4365,
-    "social": 0.4179,
-    "freshness": 0.0485
+    "momentum": 0.0486,
+    "volume": 0.0486,
+    "liquidity": 0.4371,
+    "social": 0.4172,
+    "freshness": 0.0486
   },
   "observations": [
     {
@@ -10208,7 +10208,7 @@
       "delisted": false
     }
   ],
-  "runs": 206,
+  "runs": 207,
   "calibrated": true,
   "sample_size": 600,
   "stats": {
@@ -10220,7 +10220,7 @@
     "kol_median": null,
     "kol_n": 4
   },
-  "updated_at": "2026-12-10T21:57:29.132184+00:00",
+  "updated_at": "2026-12-11T10:00:36.327109+00:00",
   "correlations": {
     "momentum": -0.315,
     "volume": -0.108,

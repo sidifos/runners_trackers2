@@ -15873,7 +15873,7 @@
     "tokens whose volume credibility was already marginal fail 79% of the time vs 57% baseline (worse), median outcome -73% over 70 calls",
     "tokens with under $60k liquidity fail 75% of the time vs 57% baseline (worse), median outcome -56% over 154 calls"
   ],
-  "reviews": 205,
+  "reviews": 206,
   "suggested_config": {
     "min_age_hours": {
       "from": 3,
@@ -15891,7 +15891,7 @@
       "why": "tokens with under $60k liquidity fail 75% of the time vs 57% baseline (worse), median outcome -56% over 154 calls"
     }
   },
-  "updated_at": "2026-12-10T21:57:28.164585+00:00",
+  "updated_at": "2026-12-11T10:00:36.291943+00:00",
   "scorecard": {
     "reviewed": 120,
     "good": 15,
