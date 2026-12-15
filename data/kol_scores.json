@@ -7,7 +7,7 @@
    "entry_ts": 1793488390.107222,
    "peak_mcap": 10516552.0,
    "last_mcap": 0.0,
-   "last_ts": 1797238664.859862
+   "last_ts": 1797294865.554841
   },
   "Dior|Jy8kKwumNBdg3VtpvkzKh22kLQSw57Zr8sfdSSjpump": {
    "kol": "Dior",
@@ -16,7 +16,7 @@
    "entry_ts": 1793488390.107233,
    "peak_mcap": 10516552.0,
    "last_mcap": 0.0,
-   "last_ts": 1797238664.859871
+   "last_ts": 1797294865.554851
   },
   "Cooker|8pjfN5Ayb4rucGpYE3tZWN6v3EysizjPx1v62zx1pump": {
    "kol": "Cooker",
@@ -24,8 +24,8 @@
    "entry_mcap": 342327.0,
    "entry_ts": 1793488390.107238,
    "peak_mcap": 376462.0,
-   "last_mcap": 4474.0,
-   "last_ts": 1797238664.859873
+   "last_mcap": 4226.0,
+   "last_ts": 1797294865.554853
   },
   "Solcrow|Ewyifvp8X9NxeaKawXamGXBFDisuMfcFfcdvSZ8opump": {
    "kol": "Solcrow",
@@ -34,7 +34,7 @@
    "entry_ts": 1793488390.10724,
    "peak_mcap": 69099.0,
    "last_mcap": 0.0,
-   "last_ts": 1797238664.859874
+   "last_ts": 1797294865.554854
   },
   "LeykoFR|4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz": {
    "kol": "LeykoFR",
@@ -42,8 +42,8 @@
    "entry_mcap": 12524760.0,
    "entry_ts": 1793575647.563317,
    "peak_mcap": 18613178.0,
-   "last_mcap": 998610.0,
-   "last_ts": 1797238664.859875
+   "last_mcap": 954028.0,
+   "last_ts": 1797294865.554856
   },
   "Dior|BngAfLZxaWN2QvpFhRbUHydYGr8zA7YTSA178G8Epump": {
    "kol": "Dior",
@@ -52,7 +52,7 @@
    "entry_ts": 1793630869.250257,
    "peak_mcap": 260204.0,
    "last_mcap": 0.0,
-   "last_ts": 1797238664.859876
+   "last_ts": 1797294865.554858
   },
   "Solcrow|DTVcrMAEMwpSSBvu6W7P3BLZsRhFZb6bSzARFDqobfCT": {
    "kol": "Solcrow",
@@ -61,7 +61,7 @@
    "entry_ts": 1793630869.25027,
    "peak_mcap": 196193.0,
    "last_mcap": 0.0,
-   "last_ts": 1797238664.859877
+   "last_ts": 1797294865.554858
   },
   "Loopier|5DnWmSL9t3YqK5MeYq8ozJpna46VcdePWzHvyN8avg2g": {
    "kol": "Loopier",
@@ -69,8 +69,8 @@
    "entry_mcap": 243832.0,
    "entry_ts": 1793713223.159405,
    "peak_mcap": 247308.0,
-   "last_mcap": 0.0,
-   "last_ts": 1797238664.859877
+   "last_mcap": 4718.0,
+   "last_ts": 1797294865.55486
   },
   "OGAntD|5DnWmSL9t3YqK5MeYq8ozJpna46VcdePWzHvyN8avg2g": {
    "kol": "OGAntD",
@@ -78,8 +78,8 @@
    "entry_mcap": 243832.0,
    "entry_ts": 1793713223.159414,
    "peak_mcap": 247308.0,
-   "last_mcap": 0.0,
-   "last_ts": 1797238664.859878
+   "last_mcap": 4718.0,
+   "last_ts": 1797294865.554861
   },
   "Mitch|DDmGnuvroxVrb7CSyjYcezFU8gnAfhKasg4ZZezmpump": {
    "kol": "Mitch",
@@ -87,8 +87,8 @@
    "entry_mcap": 1856016.0,
    "entry_ts": 1793752247.812107,
    "peak_mcap": 1870019.0,
-   "last_mcap": 123907.0,
-   "last_ts": 1797238664.859879
+   "last_mcap": 111200.0,
+   "last_ts": 1797294865.554862
   },
   "OGAntD|DDmGnuvroxVrb7CSyjYcezFU8gnAfhKasg4ZZezmpump": {
    "kol": "OGAntD",
@@ -96,8 +96,8 @@
    "entry_mcap": 1856016.0,
    "entry_ts": 1793752247.812116,
    "peak_mcap": 1870019.0,
-   "last_mcap": 123907.0,
-   "last_ts": 1797238664.85988
+   "last_mcap": 111200.0,
+   "last_ts": 1797294865.554862
   },
   "LatucheFR|DDmGnuvroxVrb7CSyjYcezFU8gnAfhKasg4ZZezmpump": {
    "kol": "LatucheFR",
@@ -105,8 +105,8 @@
    "entry_mcap": 1856016.0,
    "entry_ts": 1793752247.812117,
    "peak_mcap": 1870019.0,
-   "last_mcap": 123907.0,
-   "last_ts": 1797238664.859881
+   "last_mcap": 111200.0,
+   "last_ts": 1797294865.554863
   },
   "OGAntD|AxPzkSJKU3ACqZu7qpq8ov29g4BENZBM4SAZwUUUFo8M": {
    "kol": "OGAntD",
@@ -114,8 +114,8 @@
    "entry_mcap": 88176.0,
    "entry_ts": 1793752247.812122,
    "peak_mcap": 103003.0,
-   "last_mcap": 2978.0,
-   "last_ts": 1797238664.859882
+   "last_mcap": 2961.0,
+   "last_ts": 1797294865.554865
   },
   "Solcrow|6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "kol": "Solcrow",
@@ -123,8 +123,8 @@
    "entry_mcap": 118903673.0,
    "entry_ts": 1793752247.812125,
    "peak_mcap": 127112269.0,
-   "last_mcap": 57172920.0,
-   "last_ts": 1797238664.859883
+   "last_mcap": 54695749.0,
+   "last_ts": 1797294865.554866
   },
   "Gasp|6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "kol": "Gasp",
@@ -132,8 +132,8 @@
    "entry_mcap": 118903673.0,
    "entry_ts": 1793752247.812127,
    "peak_mcap": 127112269.0,
-   "last_mcap": 57172920.0,
-   "last_ts": 1797238664.859884
+   "last_mcap": 54695749.0,
+   "last_ts": 1797294865.554867
   },
   "LeykoFR|6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "kol": "LeykoFR",
@@ -141,8 +141,8 @@
    "entry_mcap": 118903673.0,
    "entry_ts": 1793752247.812129,
    "peak_mcap": 127112269.0,
-   "last_mcap": 57172920.0,
-   "last_ts": 1797238664.859885
+   "last_mcap": 54695749.0,
+   "last_ts": 1797294865.554868
   },
   "Giann|6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "kol": "Giann",
@@ -150,8 +150,8 @@
    "entry_mcap": 118903673.0,
    "entry_ts": 1793752247.81213,
    "peak_mcap": 127112269.0,
-   "last_mcap": 57172920.0,
-   "last_ts": 1797238664.859886
+   "last_mcap": 54695749.0,
+   "last_ts": 1797294865.554869
   },
   "Dior|DDmGnuvroxVrb7CSyjYcezFU8gnAfhKasg4ZZezmpump": {
    "kol": "Dior",
@@ -159,8 +159,8 @@
    "entry_mcap": 1465509.0,
    "entry_ts": 1793800135.042045,
    "peak_mcap": 1465509.0,
-   "last_mcap": 123907.0,
-   "last_ts": 1797238664.859887
+   "last_mcap": 111200.0,
+   "last_ts": 1797294865.55487
   },
   "Dior|6QUHcqYuiPRHxhnYZoygewXtNQr9kUrhc9Tmwgtbpump": {
    "kol": "Dior",
@@ -168,8 +168,8 @@
    "entry_mcap": 470290.0,
    "entry_ts": 1793800135.042057,
    "peak_mcap": 489237.0,
-   "last_mcap": 6708.0,
-   "last_ts": 1797238664.859888
+   "last_mcap": 6313.0,
+   "last_ts": 1797294865.554871
   },
   "Ethan|APLPiTjBWzwfZ5U1TBeqLF9XJ7dV7XKGe7j4BZhkDray": {
    "kol": "Ethan",
@@ -177,8 +177,8 @@
    "entry_mcap": 935500.0,
    "entry_ts": 1793887287.412529,
    "peak_mcap": 935500.0,
-   "last_mcap": 14396.0,
-   "last_ts": 1797238664.859889
+   "last_mcap": 14092.0,
+   "last_ts": 1797294865.554872
   },
   "Zef|APLPiTjBWzwfZ5U1TBeqLF9XJ7dV7XKGe7j4BZhkDray": {
    "kol": "Zef",
@@ -186,8 +186,8 @@
    "entry_mcap": 935500.0,
    "entry_ts": 1793887287.412539,
    "peak_mcap": 935500.0,
-   "last_mcap": 14396.0,
-   "last_ts": 1797238664.85989
+   "last_mcap": 14092.0,
+   "last_ts": 1797294865.554873
   },
   "Cooker|Hbpjmu51QXzwojmtvnzzFtwpgYdP8SUwxTTDACGxpump": {
    "kol": "Cooker",
@@ -195,8 +195,8 @@
    "entry_mcap": 176156.0,
    "entry_ts": 1793887287.412544,
    "peak_mcap": 181324.0,
-   "last_mcap": 4352.0,
-   "last_ts": 1797238664.859891
+   "last_mcap": 4104.0,
+   "last_ts": 1797294865.554874
   },
   "OGAntD|BQjiYCutv9LVtbgj7pKCN2Ce6k2eUM5RSKs6kDAzpump": {
    "kol": "OGAntD",
@@ -204,8 +204,8 @@
    "entry_mcap": 150775.0,
    "entry_ts": 1793926562.833195,
    "peak_mcap": 150775.0,
-   "last_mcap": 3470.0,
-   "last_ts": 1797238664.859892
+   "last_mcap": 0.0,
+   "last_ts": 1797294865.554875
   },
   "Euris|EW1b9rcLAJe634mgxb5r4bVYxDoGU37o7YazBzjTpump": {
    "kol": "Euris",
@@ -213,8 +213,8 @@
    "entry_mcap": 76081.0,
    "entry_ts": 1793972791.820964,
    "peak_mcap": 79032.0,
-   "last_mcap": 0.0,
-   "last_ts": 1797238664.859893
+   "last_mcap": 3814.0,
+   "last_ts": 1797294865.554875
   },
   "Cooker|7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": {
    "kol": "Cooker",
@@ -222,8 +222,8 @@
    "entry_mcap": 1344896.0,
    "entry_ts": 1794009714.632003,
    "peak_mcap": 2210383.0,
-   "last_mcap": 833812.0,
-   "last_ts": 1797238664.859894
+   "last_mcap": 891238.0,
+   "last_ts": 1797294865.554876
   },
   "Cooker|BdouwEr3mwXkT6S6EmHNCjn9oEtykRKCKiUSTRF9pump": {
    "kol": "Cooker",
@@ -231,8 +231,8 @@
    "entry_mcap": 218417.0,
    "entry_ts": 1794054613.658213,
    "peak_mcap": 218417.0,
-   "last_mcap": 4245.0,
-   "last_ts": 1797238664.859895
+   "last_mcap": 4113.0,
+   "last_ts": 1797294865.554877
   },
   "Dior|87CQtouHSb6YCXaPZ1pp8jD56VudRMXBVqU3oDMD1UJT": {
    "kol": "Dior",
@@ -240,8 +240,8 @@
    "entry_mcap": 663893.0,
    "entry_ts": 1794142081.956017,
    "peak_mcap": 663893.0,
-   "last_mcap": 14522.0,
-   "last_ts": 1797238664.859896
+   "last_mcap": 13556.0,
+   "last_ts": 1797294865.554878
   },
   "Zrool|Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr": {
    "kol": "Zrool",
@@ -249,8 +249,8 @@
    "entry_mcap": 14138615.0,
    "entry_ts": 1794142081.956031,
    "peak_mcap": 14576403.0,
-   "last_mcap": 1474451.0,
-   "last_ts": 1797238664.859897
+   "last_mcap": 1043854.0,
+   "last_ts": 1797294865.554879
   },
   "Smokez|Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr": {
    "kol": "Smokez",
@@ -258,8 +258,8 @@
    "entry_mcap": 14138615.0,
    "entry_ts": 1794142081.956033,
    "peak_mcap": 14576403.0,
-   "last_mcap": 1474451.0,
-   "last_ts": 1797238664.859898
+   "last_mcap": 1043854.0,
+   "last_ts": 1797294865.55488
   },
   "Putrick|Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr": {
    "kol": "Putrick",
@@ -267,8 +267,8 @@
    "entry_mcap": 14673923.0,
    "entry_ts": 1794180702.586534,
    "peak_mcap": 14673923.0,
-   "last_mcap": 1474451.0,
-   "last_ts": 1797238664.859899
+   "last_mcap": 1043854.0,
+   "last_ts": 1797294865.554881
   },
   "OGAntD|FNxVZo25dGerP4Tw49f4aHg9xac5qw1FER9F7EzK9cTs": {
    "kol": "OGAntD",
@@ -276,8 +276,8 @@
    "entry_mcap": 100359.0,
    "entry_ts": 1794278289.412697,
    "peak_mcap": 710708.0,
-   "last_mcap": 176659.0,
-   "last_ts": 1797238664.8599
+   "last_mcap": 341808.0,
+   "last_ts": 1797294865.554882
   },
   "Dior|6mXFCoZ515w37YfmwXGJMPfQfiK5tr9WkihW3oN9pump": {
    "kol": "Dior",
@@ -285,8 +285,8 @@
    "entry_mcap": 391360.0,
    "entry_ts": 1794320550.325544,
    "peak_mcap": 407516.0,
-   "last_mcap": 7158.0,
-   "last_ts": 1797238664.859901
+   "last_mcap": 6200.0,
+   "last_ts": 1797294865.554883
   },
   "Solcrow|9S1DYY1wKRuETUfQ88pDtpxrKf5CsEJcYompw2CRApad": {
    "kol": "Solcrow",
@@ -295,7 +295,7 @@
    "entry_ts": 1794320550.325559,
    "peak_mcap": 87042.0,
    "last_mcap": 0.0,
-   "last_ts": 1797238664.859902
+   "last_ts": 1797294865.554883
   },
   "Ethan|4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "kol": "Ethan",
@@ -303,8 +303,8 @@
    "entry_mcap": 17180028.0,
    "entry_ts": 1794448350.578569,
    "peak_mcap": 17738269.0,
-   "last_mcap": 2897286.0,
-   "last_ts": 1797238664.859903
+   "last_mcap": 3378485.0,
+   "last_ts": 1797294865.554884
   },
   "Cooker|5qaP7oKUqKffwwo5DaEqDoTtsBLMpdbQTxEkCDaTpump": {
    "kol": "Cooker",
@@ -312,8 +312,8 @@
    "entry_mcap": 3509952.0,
    "entry_ts": 1794448350.578578,
    "peak_mcap": 3509952.0,
-   "last_mcap": 164593.0,
-   "last_ts": 1797238664.859903
+   "last_mcap": 160212.0,
+   "last_ts": 1797294865.554885
   },
   "LatucheFR|5qaP7oKUqKffwwo5DaEqDoTtsBLMpdbQTxEkCDaTpump": {
    "kol": "LatucheFR",
@@ -321,8 +321,8 @@
    "entry_mcap": 3509952.0,
    "entry_ts": 1794448350.57858,
    "peak_mcap": 3509952.0,
-   "last_mcap": 164593.0,
-   "last_ts": 1797238664.859904
+   "last_mcap": 160212.0,
+   "last_ts": 1797294865.554886
   },
   "Loopier|52jLwRnUxGrSGPu65aGMgKrWdpMDFmyR3Gyf3sivpump": {
    "kol": "Loopier",
@@ -331,7 +331,7 @@
    "entry_ts": 1794578286.052657,
    "peak_mcap": 62286.0,
    "last_mcap": 0.0,
-   "last_ts": 1797238664.859905
+   "last_ts": 1797294865.554887
   },
   "LatucheFR|EcCpMnjc3wJQrCKSsyrzyJiXRwY6AZPLzSaWR2bPpump": {
    "kol": "LatucheFR",
@@ -339,8 +339,8 @@
    "entry_mcap": 84814.0,
    "entry_ts": 1794661205.844969,
    "peak_mcap": 84814.0,
-   "last_mcap": 2851.0,
-   "last_ts": 1797238664.859906
+   "last_mcap": 2827.0,
+   "last_ts": 1797294865.554888
   },
   "Ansem|4B8CdHPZ8ng1CtMP2Jk2W8wGAwJ5nJnap1deVsz2pump": {
    "kol": "Ansem",
@@ -348,8 +348,8 @@
    "entry_mcap": 619054.0,
    "entry_ts": 1794840594.554384,
    "peak_mcap": 636150.0,
-   "last_mcap": 22081.0,
-   "last_ts": 1797238664.859907
+   "last_mcap": 25519.0,
+   "last_ts": 1797294865.554888
   },
   "Loopier|4B8CdHPZ8ng1CtMP2Jk2W8wGAwJ5nJnap1deVsz2pump": {
    "kol": "Loopier",
@@ -357,8 +357,8 @@
    "entry_mcap": 619054.0,
    "entry_ts": 1794840594.554395,
    "peak_mcap": 636150.0,
-   "last_mcap": 22081.0,
-   "last_ts": 1797238664.859908
+   "last_mcap": 25519.0,
+   "last_ts": 1797294865.554889
   },
   "Dior|HkRQ6Qcadi5yuoNpZdA1Q7yVF3r7LdEmAw1aKkSxpump": {
    "kol": "Dior",
@@ -366,8 +366,8 @@
    "entry_mcap": 308197.0,
    "entry_ts": 1794840594.5544,
    "peak_mcap": 427023.0,
-   "last_mcap": 171304.0,
-   "last_ts": 1797238664.859908
+   "last_mcap": 161516.0,
+   "last_ts": 1797294865.55489
   },
   "Cooker|HkRQ6Qcadi5yuoNpZdA1Q7yVF3r7LdEmAw1aKkSxpump": {
    "kol": "Cooker",
@@ -375,8 +375,8 @@
    "entry_mcap": 308197.0,
    "entry_ts": 1794840594.554402,
    "peak_mcap": 427023.0,
-   "last_mcap": 171304.0,
-   "last_ts": 1797238664.859909
+   "last_mcap": 161516.0,
+   "last_ts": 1797294865.554891
   },
   "Solcrow|GYZ3toP3xAc7xgHfnGBc419ksvtX1w8oP6Tc2bVupump": {
    "kol": "Solcrow",
@@ -384,8 +384,8 @@
    "entry_mcap": 299131.0,
    "entry_ts": 1794929521.502342,
    "peak_mcap": 299131.0,
-   "last_mcap": 3249.0,
-   "last_ts": 1797238664.85991
+   "last_mcap": 3592.0,
+   "last_ts": 1797294865.554891
   },
   "Solcrow|A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": {
    "kol": "Solcrow",
@@ -393,8 +393,8 @@
    "entry_mcap": 23525.0,
    "entry_ts": 1794929521.502355,
    "peak_mcap": 23525.0,
-   "last_mcap": 17551.0,
-   "last_ts": 1797238664.859911
+   "last_mcap": 15600.0,
+   "last_ts": 1797294865.554892
   },
   "Ozark|A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": {
    "kol": "Ozark",
@@ -402,8 +402,8 @@
    "entry_mcap": 23525.0,
    "entry_ts": 1794929521.502357,
    "peak_mcap": 23525.0,
-   "last_mcap": 17551.0,
-   "last_ts": 1797238664.859912
+   "last_mcap": 15600.0,
+   "last_ts": 1797294865.554893
   },
   "Solcrow|BjFcaSPgxVmeX8RtmT4suLqDoRpB9smHtg7aRBJagpad": {
    "kol": "Solcrow",
@@ -411,8 +411,8 @@
    "entry_mcap": 254248.0,
    "entry_ts": 1794929521.502358,
    "peak_mcap": 254248.0,
-   "last_mcap": 9513.0,
-   "last_ts": 1797238664.859913
+   "last_mcap": 6923.0,
+   "last_ts": 1797294865.554894
   },
   "Cooker|8HXsCMy8ma8QP2yVZXG5SZYyaTZw5AUrUDha1G4upump": {
    "kol": "Cooker",
@@ -420,8 +420,8 @@
    "entry_mcap": 154631.0,
    "entry_ts": 1795052909.808629,
    "peak_mcap": 324950.0,
-   "last_mcap": 1766.0,
-   "last_ts": 1797238664.859913
+   "last_mcap": 1427.0,
+   "last_ts": 1797294865.554895
   },
   "Bronskee|FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump": {
    "kol": "Bronskee",
@@ -429,8 +429,8 @@
    "entry_mcap": 1213069.0,
    "entry_ts": 1795052909.80864,
    "peak_mcap": 1254283.0,
-   "last_mcap": 254354.0,
-   "last_ts": 1797238664.859914
+   "last_mcap": 249856.0,
+   "last_ts": 1797294865.554895
   },
   "Dior|GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump": {
    "kol": "Dior",
@@ -438,8 +438,8 @@
    "entry_mcap": 124439.0,
    "entry_ts": 1795186537.462102,
    "peak_mcap": 127068.0,
-   "last_mcap": 5945.0,
-   "last_ts": 1797238664.859915
+   "last_mcap": 6019.0,
+   "last_ts": 1797294865.554896
   },
   "Cooker|8mnJZnxaNLqVwkaWWGH7dKmoEzyYzGJx5pHaCp7spump": {
    "kol": "Cooker",
@@ -447,8 +447,8 @@
    "entry_mcap": 152678.0,
    "entry_ts": 1795223630.16909,
    "peak_mcap": 152678.0,
-   "last_mcap": 17601.0,
-   "last_ts": 1797238664.859915
+   "last_mcap": 14625.0,
+   "last_ts": 1797294865.554897
   },
   "Cooker|FuKY3dk7QmpbDdQRjzbjB3G6PiCuqKNvN4dAWDpwpump": {
    "kol": "Cooker",
@@ -456,8 +456,8 @@
    "entry_mcap": 249300.0,
    "entry_ts": 1795394416.15199,
    "peak_mcap": 262360.0,
-   "last_mcap": 12580.0,
-   "last_ts": 1797238664.859916
+   "last_mcap": 12835.0,
+   "last_ts": 1797294865.554897
   },
   "Zrool|3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f": {
    "kol": "Zrool",
@@ -465,8 +465,8 @@
    "entry_mcap": 1297232.0,
    "entry_ts": 1795625387.202278,
    "peak_mcap": 1297232.0,
-   "last_mcap": 24588.0,
-   "last_ts": 1797238664.859916
+   "last_mcap": 22882.0,
+   "last_ts": 1797294865.554898
   },
   "Loopier|5EmvWDizkpjAXbcfCcVq69w1id8GaLzi4LLwtuSgpump": {
    "kol": "Loopier",
@@ -474,8 +474,8 @@
    "entry_mcap": 294438.0,
    "entry_ts": 1795625387.202289,
    "peak_mcap": 299479.0,
-   "last_mcap": 7004.0,
-   "last_ts": 1797238664.859917
+   "last_mcap": 6579.0,
+   "last_ts": 1797294865.554899
   },
   "Solcrow|38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": {
    "kol": "Solcrow",
@@ -483,8 +483,8 @@
    "entry_mcap": 1244574.0,
    "entry_ts": 1795625387.202293,
    "peak_mcap": 1244574.0,
-   "last_mcap": 84418.0,
-   "last_ts": 1797238664.859918
+   "last_mcap": 68832.0,
+   "last_ts": 1797294865.554899
   },
   "Gasp|CUg7AzWL5p8imZVqqdjEPgRhUsXAkBMW5JxkSJ9fpump": {
    "kol": "Gasp",
@@ -492,8 +492,8 @@
    "entry_mcap": 648857.0,
    "entry_ts": 1795625387.202295,
    "peak_mcap": 764397.0,
-   "last_mcap": 118862.0,
-   "last_ts": 1797238664.859919
+   "last_mcap": 107208.0,
+   "last_ts": 1797294865.5549
   },
   "Dior|32rBxcFjCFnyqZ41CEPM5AL67X1dcw8w83vZt6Kxpump": {
    "kol": "Dior",
@@ -501,8 +501,8 @@
    "entry_mcap": 418368.0,
    "entry_ts": 1795710357.329067,
    "peak_mcap": 468906.0,
-   "last_mcap": 2914.0,
-   "last_ts": 1797238664.85992
+   "last_mcap": 2869.0,
+   "last_ts": 1797294865.554901
   },
   "Loopier|Cfmo6asAsZFx6GGQvAt4Ajxn8hN6vgWGpaSrjQKRpump": {
    "kol": "Loopier",
@@ -510,8 +510,8 @@
    "entry_mcap": 103963.0,
    "entry_ts": 1795914454.167042,
    "peak_mcap": 103963.0,
-   "last_mcap": 28918.0,
-   "last_ts": 1797238664.859921
+   "last_mcap": 25036.0,
+   "last_ts": 1797294865.554902
   },
   "Dior|HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump": {
    "kol": "Dior",
@@ -519,8 +519,8 @@
    "entry_mcap": 107211.0,
    "entry_ts": 1795914454.167055,
    "peak_mcap": 203859.0,
-   "last_mcap": 10907.0,
-   "last_ts": 1797238664.859921
+   "last_mcap": 8904.0,
+   "last_ts": 1797294865.554902
   },
   "Solcrow|ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump": {
    "kol": "Solcrow",
@@ -528,8 +528,8 @@
    "entry_mcap": 168079.0,
    "entry_ts": 1795914454.167063,
    "peak_mcap": 168079.0,
-   "last_mcap": 8519.0,
-   "last_ts": 1797238664.859922
+   "last_mcap": 7550.0,
+   "last_ts": 1797294865.554903
   },
   "Cooker|6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "kol": "Cooker",
@@ -537,8 +537,8 @@
    "entry_mcap": 39822654.0,
    "entry_ts": 1796174100.119085,
    "peak_mcap": 61618048.0,
-   "last_mcap": 57172920.0,
-   "last_ts": 1797238664.859923
+   "last_mcap": 54695749.0,
+   "last_ts": 1797294865.554903
   },
   "Putrick|6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "kol": "Putrick",
@@ -546,8 +546,8 @@
    "entry_mcap": 39822654.0,
    "entry_ts": 1796174100.119095,
    "peak_mcap": 61618048.0,
-   "last_mcap": 57172920.0,
-   "last_ts": 1797238664.859924
+   "last_mcap": 54695749.0,
+   "last_ts": 1797294865.554904
   },
   "Lupeer|6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "kol": "Lupeer",
@@ -555,8 +555,8 @@
    "entry_mcap": 39822654.0,
    "entry_ts": 1796174100.119097,
    "peak_mcap": 61618048.0,
-   "last_mcap": 57172920.0,
-   "last_ts": 1797238664.859925
+   "last_mcap": 54695749.0,
+   "last_ts": 1797294865.554905
   },
   "LeykoFR|DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": {
    "kol": "LeykoFR",
@@ -564,8 +564,8 @@
    "entry_mcap": 14565039.0,
    "entry_ts": 1796174100.119102,
    "peak_mcap": 17992049.0,
-   "last_mcap": 14442864.0,
-   "last_ts": 1797238664.859926
+   "last_mcap": 13712184.0,
+   "last_ts": 1797294865.554906
   },
   "Owen|F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": {
    "kol": "Owen",
@@ -573,8 +573,8 @@
    "entry_mcap": 496746.0,
    "entry_ts": 1796174100.119105,
    "peak_mcap": 670633.0,
-   "last_mcap": 104239.0,
-   "last_ts": 1797238664.859927
+   "last_mcap": 78440.0,
+   "last_ts": 1797294865.554906
   },
   "Owen|CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": {
    "kol": "Owen",
@@ -582,8 +582,8 @@
    "entry_mcap": 815300.0,
    "entry_ts": 1796174100.119108,
    "peak_mcap": 2700955.0,
-   "last_mcap": 525409.0,
-   "last_ts": 1797238664.859928
+   "last_mcap": 257553.0,
+   "last_ts": 1797294865.554907
   },
   "Lupeer|Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": {
    "kol": "Lupeer",
@@ -591,8 +591,8 @@
    "entry_mcap": 91078910.0,
    "entry_ts": 1796174100.119111,
    "peak_mcap": 93859689.0,
-   "last_mcap": 79270536.0,
-   "last_ts": 1797238664.859928
+   "last_mcap": 77672910.0,
+   "last_ts": 1797294865.554908
   },
   "Giann|Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": {
    "kol": "Giann",
@@ -600,8 +600,8 @@
    "entry_mcap": 91078910.0,
    "entry_ts": 1796174100.119112,
    "peak_mcap": 93859689.0,
-   "last_mcap": 79270536.0,
-   "last_ts": 1797238664.859929
+   "last_mcap": 77672910.0,
+   "last_ts": 1797294865.554909
   },
   "Zrool|6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "kol": "Zrool",
@@ -609,8 +609,8 @@
    "entry_mcap": 58754441.0,
    "entry_ts": 1796278586.018665,
    "peak_mcap": 61618048.0,
-   "last_mcap": 57172920.0,
-   "last_ts": 1797238664.85993
+   "last_mcap": 54695749.0,
+   "last_ts": 1797294865.554909
   },
   "Ozark|6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "kol": "Ozark",
@@ -618,8 +618,8 @@
    "entry_mcap": 58754441.0,
    "entry_ts": 1796278586.018676,
    "peak_mcap": 61618048.0,
-   "last_mcap": 57172920.0,
-   "last_ts": 1797238664.85993
+   "last_mcap": 54695749.0,
+   "last_ts": 1797294865.55491
   },
   "Solcrow|6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR": {
    "kol": "Solcrow",
@@ -627,8 +627,8 @@
    "entry_mcap": 243528.0,
    "entry_ts": 1796278586.018679,
    "peak_mcap": 246584.0,
-   "last_mcap": 9297.0,
-   "last_ts": 1797238664.859931
+   "last_mcap": 7290.0,
+   "last_ts": 1797294865.554911
   },
   "Zrool|Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": {
    "kol": "Zrool",
@@ -636,8 +636,8 @@
    "entry_mcap": 16420289.0,
    "entry_ts": 1796329793.436489,
    "peak_mcap": 21682311.0,
-   "last_mcap": 11163440.0,
-   "last_ts": 1797238664.859932
+   "last_mcap": 10543177.0,
+   "last_ts": 1797294865.554911
   },
   "Gasp|Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": {
    "kol": "Gasp",
@@ -645,8 +645,8 @@
    "entry_mcap": 16420289.0,
    "entry_ts": 1796329793.436498,
    "peak_mcap": 21682311.0,
-   "last_mcap": 11163440.0,
-   "last_ts": 1797238664.859933
+   "last_mcap": 10543177.0,
+   "last_ts": 1797294865.554912
   },
   "Putrick|Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": {
    "kol": "Putrick",
@@ -654,8 +654,8 @@
    "entry_mcap": 16420289.0,
    "entry_ts": 1796329793.4365,
    "peak_mcap": 21682311.0,
-   "last_mcap": 11163440.0,
-   "last_ts": 1797238664.859933
+   "last_mcap": 10543177.0,
+   "last_ts": 1797294865.554913
   },
   "Keanu|A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": {
    "kol": "Keanu",
@@ -663,8 +663,8 @@
    "entry_mcap": 22349.0,
    "entry_ts": 1796329793.436505,
    "peak_mcap": 22734.0,
-   "last_mcap": 17551.0,
-   "last_ts": 1797238664.859934
+   "last_mcap": 15600.0,
+   "last_ts": 1797294865.554914
   },
   "Gasp|A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": {
    "kol": "Gasp",
@@ -672,8 +672,8 @@
    "entry_mcap": 22349.0,
    "entry_ts": 1796329793.436507,
    "peak_mcap": 22734.0,
-   "last_mcap": 17551.0,
-   "last_ts": 1797238664.859935
+   "last_mcap": 15600.0,
+   "last_ts": 1797294865.554914
   },
   "Putrick|A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": {
    "kol": "Putrick",
@@ -681,8 +681,8 @@
    "entry_mcap": 22349.0,
    "entry_ts": 1796329793.436508,
    "peak_mcap": 22734.0,
-   "last_mcap": 17551.0,
-   "last_ts": 1797238664.859936
+   "last_mcap": 15600.0,
+   "last_ts": 1797294865.554915
   },
   "OGAntD|9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": {
    "kol": "OGAntD",
@@ -690,8 +690,8 @@
    "entry_mcap": 124267.0,
    "entry_ts": 1796394096.498572,
    "peak_mcap": 124267.0,
-   "last_mcap": 1270.0,
-   "last_ts": 1797238664.859937
+   "last_mcap": 3702.0,
+   "last_ts": 1797294865.554916
   },
   "Lupeer|Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": {
    "kol": "Lupeer",
@@ -699,8 +699,8 @@
    "entry_mcap": 19806546.0,
    "entry_ts": 1796437304.051462,
    "peak_mcap": 21682311.0,
-   "last_mcap": 11163440.0,
-   "last_ts": 1797238664.859938
+   "last_mcap": 10543177.0,
+   "last_ts": 1797294865.554917
   },
   "Dior|CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": {
    "kol": "Dior",
@@ -708,8 +708,8 @@
    "entry_mcap": 199044.0,
    "entry_ts": 1796668186.916253,
    "peak_mcap": 269930.0,
-   "last_mcap": 158888.0,
-   "last_ts": 1797238664.859939
+   "last_mcap": 107506.0,
+   "last_ts": 1797294865.554918
   },
   "Cooker|CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": {
    "kol": "Cooker",
@@ -717,8 +717,8 @@
    "entry_mcap": 199044.0,
    "entry_ts": 1796668186.916262,
    "peak_mcap": 269930.0,
-   "last_mcap": 158888.0,
-   "last_ts": 1797238664.859939
+   "last_mcap": 107506.0,
+   "last_ts": 1797294865.554918
   },
   "Dior|6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": {
    "kol": "Dior",
@@ -726,8 +726,8 @@
    "entry_mcap": 279194.0,
    "entry_ts": 1796668186.916264,
    "peak_mcap": 429248.0,
-   "last_mcap": 225256.0,
-   "last_ts": 1797238664.85994
+   "last_mcap": 244714.0,
+   "last_ts": 1797294865.554919
   },
   "Ghostee|6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "kol": "Ghostee",
@@ -735,8 +735,8 @@
    "entry_mcap": 55048558.0,
    "entry_ts": 1796751722.154985,
    "peak_mcap": 61618048.0,
-   "last_mcap": 57172920.0,
-   "last_ts": 1797238664.859941
+   "last_mcap": 54695749.0,
+   "last_ts": 1797294865.55492
   },
   "OGAntD|3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump": {
    "kol": "OGAntD",
@@ -744,8 +744,8 @@
    "entry_mcap": 70916.0,
    "entry_ts": 1796751722.155002,
    "peak_mcap": 70916.0,
-   "last_mcap": 5050.0,
-   "last_ts": 1797238664.859942
+   "last_mcap": 5057.0,
+   "last_ts": 1797294865.554921
   },
   "Dior|CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": {
    "kol": "Dior",
@@ -753,17 +753,17 @@
    "entry_mcap": 163869.0,
    "entry_ts": 1796791117.666402,
    "peak_mcap": 163869.0,
-   "last_mcap": 9680.0,
-   "last_ts": 1797238664.859943
+   "last_mcap": 8164.0,
+   "last_ts": 1797294865.554922
   },
   "Owen|7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": {
    "kol": "Owen",
    "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
    "entry_mcap": 724248.0,
    "entry_ts": 1796846384.3216,
-   "peak_mcap": 2278650.0,
-   "last_mcap": 1829458.0,
-   "last_ts": 1797238664.859944
+   "peak_mcap": 2844035.0,
+   "last_mcap": 2844035.0,
+   "last_ts": 1797294865.554924
   },
   "Cooker|J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU": {
    "kol": "Cooker",
@@ -771,8 +771,8 @@
    "entry_mcap": 451241.0,
    "entry_ts": 1796939972.673155,
    "peak_mcap": 451241.0,
-   "last_mcap": 42920.0,
-   "last_ts": 1797238664.859945
+   "last_mcap": 28326.0,
+   "last_ts": 1797294865.554925
   },
   "Owen|NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": {
    "kol": "Owen",
@@ -780,8 +780,8 @@
    "entry_mcap": 5055766.0,
    "entry_ts": 1796983355.467036,
    "peak_mcap": 5164354.0,
-   "last_mcap": 1867451.0,
-   "last_ts": 1797238664.859946
+   "last_mcap": 1491920.0,
+   "last_ts": 1797294865.554925
   },
   "Dior|3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": {
    "kol": "Dior",
@@ -789,8 +789,8 @@
    "entry_mcap": 1541085.0,
    "entry_ts": 1797111339.278125,
    "peak_mcap": 1558739.0,
-   "last_mcap": 374748.0,
-   "last_ts": 1797238664.859947
+   "last_mcap": 270347.0,
+   "last_ts": 1797294865.554926
   },
   "Dior|AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo": {
    "kol": "Dior",
@@ -798,8 +798,8 @@
    "entry_mcap": 85230.0,
    "entry_ts": 1797111339.278135,
    "peak_mcap": 104615.0,
-   "last_mcap": 11824.0,
-   "last_ts": 1797238664.859948
+   "last_mcap": 10865.0,
+   "last_ts": 1797294865.554927
   },
   "Solcrow|Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU": {
    "kol": "Solcrow",
@@ -807,8 +807,8 @@
    "entry_mcap": 312579.0,
    "entry_ts": 1797150399.581045,
    "peak_mcap": 312579.0,
-   "last_mcap": 205754.0,
-   "last_ts": 1797238664.859948
+   "last_mcap": 133858.0,
+   "last_ts": 1797294865.554927
   },
   "Owen|GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump": {
    "kol": "Owen",
@@ -816,8 +816,8 @@
    "entry_mcap": 175060.0,
    "entry_ts": 1797150399.581056,
    "peak_mcap": 175420.0,
-   "last_mcap": 16479.0,
-   "last_ts": 1797238664.859949
+   "last_mcap": 15974.0,
+   "last_ts": 1797294865.554928
   },
   "Dior|NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": {
    "kol": "Dior",
@@ -825,8 +825,8 @@
    "entry_mcap": 2522073.0,
    "entry_ts": 1797195467.818435,
    "peak_mcap": 2522073.0,
-   "last_mcap": 1867451.0,
-   "last_ts": 1797238664.85995
+   "last_mcap": 1491920.0,
+   "last_ts": 1797294865.554929
   },
   "Cooker|9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump": {
    "kol": "Cooker",
@@ -834,8 +834,17 @@
    "entry_mcap": 454358.0,
    "entry_ts": 1797238662.633714,
    "peak_mcap": 454358.0,
-   "last_mcap": 434068.0,
-   "last_ts": 1797238664.859951
+   "last_mcap": 134929.0,
+   "last_ts": 1797294865.554929
+  },
+  "Owen|jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": {
+   "kol": "Owen",
+   "mint": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+   "entry_mcap": 285470.0,
+   "entry_ts": 1797294863.304356,
+   "peak_mcap": 285470.0,
+   "last_mcap": 275865.0,
+   "last_ts": 1797294865.554931
   }
  },
  "scores": {
@@ -860,7 +869,7 @@
    "median_multiple": 1.04,
    "median_entry_mcap": 293696,
    "still_up_rate": 0.0,
-   "dead_rate": 56.2,
+   "dead_rate": 62.5,
    "measured": true
   },
   "Cooker": {
@@ -872,7 +881,7 @@
    "median_multiple": 1.05,
    "median_entry_mcap": 308197,
    "still_up_rate": 7.7,
-   "dead_rate": 53.8,
+   "dead_rate": 61.5,
    "measured": true
   },
   "Solcrow": {
@@ -1004,7 +1013,7 @@
    "median_multiple": 1.04,
    "median_entry_mcap": 15279452,
    "still_up_rate": 0.0,
-   "dead_rate": 25.0,
+   "dead_rate": 50.0,
    "measured": false
   },
   "Smokez": {
@@ -1016,7 +1025,7 @@
    "median_multiple": 1.03,
    "median_entry_mcap": 14138615,
    "still_up_rate": 0.0,
-   "dead_rate": 0.0,
+   "dead_rate": 100.0,
    "measured": false
   },
   "Putrick": {
@@ -1028,7 +1037,7 @@
    "median_multiple": 1.17,
    "median_entry_mcap": 15547106,
    "still_up_rate": 25.0,
-   "dead_rate": 0.0,
+   "dead_rate": 25.0,
    "measured": false
   },
   "Ansem": {
@@ -1080,15 +1089,15 @@
    "measured": false
   },
   "Owen": {
-   "calls": 5,
-   "early_alpha_2x": 40.0,
-   "early_alpha_3x": 40.0,
+   "calls": 6,
+   "early_alpha_2x": 33.3,
+   "early_alpha_3x": 33.3,
    "early_alpha_5x": 0.0,
    "early_alpha_10x": 0.0,
-   "median_multiple": 1.35,
-   "median_entry_mcap": 724248,
-   "still_up_rate": 20.0,
-   "dead_rate": 20.0,
+   "median_multiple": 1.19,
+   "median_entry_mcap": 610497,
+   "still_up_rate": 16.7,
+   "dead_rate": 16.7,
    "measured": false
   },
   "Keanu": {
@@ -1111,12 +1120,12 @@
    "early_alpha_10x": 0.0,
    "median_multiple": 1.12,
    "median_entry_mcap": 55048558,
-   "still_up_rate": 100.0,
+   "still_up_rate": 0.0,
    "dead_rate": 0.0,
    "measured": false
   }
  },
- "updated_at": "2026-12-14T08:57:44.860144+00:00",
+ "updated_at": "2026-12-15T00:34:25.555141+00:00",
  "ranking": [
   {
    "kol": "Cented",
@@ -1772,7 +1781,7 @@
    "seed_tier": "C",
    "value": 30.0,
    "basis": "reputation prior",
-   "calls": 5
+   "calls": 6
   },
   {
    "kol": "Rev",
