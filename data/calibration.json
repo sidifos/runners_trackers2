@@ -2,181 +2,11 @@
   "weights": {
     "momentum": 0.049,
     "volume": 0.049,
-    "liquidity": 0.4414,
+    "liquidity": 0.4413,
     "social": 0.4115,
     "freshness": 0.049
   },
   "observations": [
-    {
-      "mint": "Fp4JkqEcKYKBKhb9iMu9NSDeo71HWgq2q9QtXaaKpump",
-      "symbol": "paws",
-      "return_pct": 20.5,
-      "parts": {
-        "momentum": 9.8,
-        "volume": 55.1,
-        "liquidity": 54.4,
-        "social": 65.0,
-        "freshness": 40.0,
-        "kol_multiplier": 1.0,
-        "trust_factor": 0.9
-      },
-      "score": 52.54,
-      "kol_buyers": 0,
-      "delisted": false
-    },
-    {
-      "mint": "4eiNbSrXgtbeuBSvyKLvZjZB1NTz1DsLrUrHXS3Npump",
-      "symbol": "files",
-      "return_pct": -8.4,
-      "parts": {
-        "momentum": 66.1,
-        "volume": 40.9,
-        "liquidity": 39.7,
-        "social": 65.0,
-        "freshness": 100.0,
-        "kol_multiplier": 1.0,
-        "trust_factor": 0.9
-      },
-      "score": 51.14,
-      "kol_buyers": 0,
-      "delisted": false
-    },
-    {
-      "mint": "Tm2iqbxYjKpW8xCMe6q1xUraNMNzcG5xMztAir3pump",
-      "symbol": "Chinese",
-      "return_pct": -41.1,
-      "parts": {
-        "momentum": 1.9,
-        "volume": 41.8,
-        "liquidity": 44.8,
-        "social": 65.0,
-        "freshness": 20.0,
-        "kol_multiplier": 1.0,
-        "trust_factor": 1.0
-      },
-      "score": 49.62,
-      "kol_buyers": 0,
-      "delisted": false
-    },
-    {
-      "mint": "4xgqefa5WcdHWKXzqvM9MRJqWYGaHVEUnpUL4Vq5pump",
-      "symbol": "HUNG",
-      "return_pct": -87.1,
-      "parts": {
-        "momentum": 88.8,
-        "volume": 70.9,
-        "liquidity": 54.3,
-        "social": 45.0,
-        "freshness": 70.0,
-        "kol_multiplier": 1.0,
-        "trust_factor": 0.9
-      },
-      "score": 48.95,
-      "kol_buyers": 0,
-      "delisted": false
-    },
-    {
-      "mint": "5qaP7oKUqKffwwo5DaEqDoTtsBLMpdbQTxEkCDaTpump",
-      "symbol": "Max",
-      "return_pct": -6.0,
-      "parts": {
-        "momentum": 40.0,
-        "volume": 76.0,
-        "liquidity": 62.1,
-        "social": 65.0,
-        "freshness": 100.0,
-        "kol_multiplier": 1.0,
-        "trust_factor": 0.7
-      },
-      "score": 47.93,
-      "kol_buyers": 0,
-      "delisted": false
-    },
-    {
-      "mint": "FSkyjfqB26u6c2GSgpACrjbxp9yQAR8rutxprVNppump",
-      "symbol": ":3",
-      "return_pct": 21.5,
-      "parts": {
-        "momentum": 6.9,
-        "volume": 46.1,
-        "liquidity": 42.5,
-        "social": 65.0,
-        "freshness": 40.0,
-        "kol_multiplier": 1.0,
-        "trust_factor": 0.9
-      },
-      "score": 47.04,
-      "kol_buyers": 0,
-      "delisted": false
-    },
-    {
-      "mint": "AJFnmpiF4VTKeqEWtwBUarib5zKKbXcs594UyrMHpump",
-      "symbol": "AIB",
-      "return_pct": -99.1,
-      "parts": {
-        "momentum": 32.6,
-        "volume": 50.5,
-        "liquidity": 42.4,
-        "social": 70.0,
-        "freshness": 100.0,
-        "kol_multiplier": 1.0,
-        "trust_factor": 0.8
-      },
-      "score": 46.3,
-      "kol_buyers": 0,
-      "delisted": false
-    },
-    {
-      "mint": "nxPqZ4F7ux8Vph5NFu25rEP6Kx9Gr1U6Fmj36Rjpump",
-      "symbol": "Dacity",
-      "return_pct": 0.6,
-      "parts": {
-        "momentum": 9.5,
-        "volume": 64.8,
-        "liquidity": 67.1,
-        "social": 65.0,
-        "freshness": 40.0,
-        "kol_multiplier": 1.0,
-        "trust_factor": 1.0
-      },
-      "score": 61.95,
-      "kol_buyers": 0,
-      "delisted": false
-    },
-    {
-      "mint": "KMifrkYmDdAKtVXAVBEPEQxJ7qP2iLgUcfZjUZipump",
-      "symbol": "RAMBO",
-      "return_pct": 7.3,
-      "parts": {
-        "momentum": 13.7,
-        "volume": 75.0,
-        "liquidity": 55.1,
-        "social": 70.0,
-        "freshness": 70.0,
-        "kol_multiplier": 1.0,
-        "trust_factor": 1.0
-      },
-      "score": 60.9,
-      "kol_buyers": 0,
-      "delisted": false
-    },
-    {
-      "mint": "98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump",
-      "symbol": "PAID",
-      "return_pct": -18.5,
-      "parts": {
-        "momentum": 6.5,
-        "volume": 42.7,
-        "liquidity": 67.2,
-        "social": 65.0,
-        "freshness": 40.0,
-        "kol_multiplier": 1.0,
-        "trust_factor": 1.0
-      },
-      "score": 60.78,
-      "kol_buyers": 0,
-      "delisted": false
-    },
     {
       "mint": "BWJfBNeXpapG7uoqByp5KSwWgCQba8QcDmA2DQiEpump",
       "symbol": "Leonida",
@@ -10206,26 +10036,196 @@
       "score": 45.19,
       "kol_buyers": 0,
       "delisted": false
+    },
+    {
+      "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+      "symbol": "NOAH",
+      "return_pct": -47.6,
+      "parts": {
+        "momentum": 73.0,
+        "volume": 67.2,
+        "liquidity": 62.4,
+        "social": 80.0,
+        "freshness": 100.0,
+        "kol_multiplier": 1.0,
+        "trust_factor": 1.0
+      },
+      "score": 72.29,
+      "kol_buyers": 0,
+      "delisted": false
+    },
+    {
+      "mint": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
+      "symbol": "BROK",
+      "return_pct": -54.0,
+      "parts": {
+        "momentum": 62.0,
+        "volume": 66.3,
+        "liquidity": 59.1,
+        "social": 65.0,
+        "freshness": 70.0,
+        "kol_multiplier": 1.0,
+        "trust_factor": 1.0
+      },
+      "score": 62.57,
+      "kol_buyers": 0,
+      "delisted": false
+    },
+    {
+      "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+      "symbol": "SKYNET",
+      "return_pct": 34.7,
+      "parts": {
+        "momentum": 7.2,
+        "volume": 31.4,
+        "liquidity": 58.9,
+        "social": 80.0,
+        "freshness": 20.0,
+        "kol_multiplier": 1.0,
+        "trust_factor": 1.0
+      },
+      "score": 61.85,
+      "kol_buyers": 0,
+      "delisted": false
+    },
+    {
+      "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+      "symbol": "BROKBTC",
+      "return_pct": -99.8,
+      "parts": {
+        "momentum": 75.4,
+        "volume": 51.9,
+        "liquidity": 47.9,
+        "social": 70.0,
+        "freshness": 60.0,
+        "kol_multiplier": 1.0,
+        "trust_factor": 0.9
+      },
+      "score": 53.84,
+      "kol_buyers": 0,
+      "delisted": false
+    },
+    {
+      "mint": "8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8",
+      "symbol": "TETSUO",
+      "return_pct": -40.2,
+      "parts": {
+        "momentum": 12.0,
+        "volume": 38.8,
+        "liquidity": 42.8,
+        "social": 65.0,
+        "freshness": 20.0,
+        "kol_multiplier": 1.0,
+        "trust_factor": 1.0
+      },
+      "score": 49.16,
+      "kol_buyers": 0,
+      "delisted": false
+    },
+    {
+      "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
+      "symbol": "LAURA",
+      "return_pct": 152.8,
+      "parts": {
+        "momentum": 5.1,
+        "volume": 41.5,
+        "liquidity": 51.7,
+        "social": 65.0,
+        "freshness": 70.0,
+        "kol_multiplier": 1.0,
+        "trust_factor": 0.9
+      },
+      "score": 48.67,
+      "kol_buyers": 0,
+      "delisted": false
+    },
+    {
+      "mint": "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump",
+      "symbol": "Matrioshka",
+      "return_pct": -34.2,
+      "parts": {
+        "momentum": 52.3,
+        "volume": 52.8,
+        "liquidity": 37.6,
+        "social": 65.0,
+        "freshness": 100.0,
+        "kol_multiplier": 1.0,
+        "trust_factor": 0.9
+      },
+      "score": 48.62,
+      "kol_buyers": 0,
+      "delisted": false
+    },
+    {
+      "mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+      "symbol": "PINO",
+      "return_pct": 12.5,
+      "parts": {
+        "momentum": 12.8,
+        "volume": 29.8,
+        "liquidity": 57.1,
+        "social": 65.0,
+        "freshness": 20.0,
+        "kol_multiplier": 1.0,
+        "trust_factor": 0.9
+      },
+      "score": 48.43,
+      "kol_buyers": 0,
+      "delisted": false
+    },
+    {
+      "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+      "symbol": "Achi",
+      "return_pct": -47.6,
+      "parts": {
+        "momentum": 53.7,
+        "volume": 56.4,
+        "liquidity": 41.3,
+        "social": 65.0,
+        "freshness": 100.0,
+        "kol_multiplier": 1.0,
+        "trust_factor": 0.8
+      },
+      "score": 45.35,
+      "kol_buyers": 0,
+      "delisted": false
+    },
+    {
+      "mint": "GpXKFmoAkQpgLH8Srsin1syTQJUHsHyNkggcH5gYpump",
+      "symbol": "WAVE",
+      "return_pct": -63.8,
+      "parts": {
+        "momentum": 52.5,
+        "volume": 42.5,
+        "liquidity": 43.5,
+        "social": 0.0,
+        "freshness": 100.0,
+        "kol_multiplier": 1.0,
+        "trust_factor": 1.0
+      },
+      "score": 28.7,
+      "kol_buyers": 0,
+      "delisted": false
     }
   ],
-  "runs": 220,
+  "runs": 221,
   "calibrated": true,
   "sample_size": 600,
   "stats": {
     "n": 600,
-    "median_return": -28.1,
-    "hit_rate": 20.8,
-    "big_win_rate": 1.2,
+    "median_return": -29.0,
+    "hit_rate": 20.7,
+    "big_win_rate": 1.3,
     "rug_rate": 0.2,
     "kol_median": null,
     "kol_n": 4
   },
-  "updated_at": "2026-12-17T23:25:55.092310+00:00",
+  "updated_at": "2026-12-18T11:58:44.550864+00:00",
   "correlations": {
-    "momentum": -0.367,
-    "volume": -0.126,
-    "liquidity": 0.222,
-    "social": 0.05,
-    "freshness": -0.386
+    "momentum": -0.372,
+    "volume": -0.137,
+    "liquidity": 0.22,
+    "social": 0.052,
+    "freshness": -0.383
   }
 }
