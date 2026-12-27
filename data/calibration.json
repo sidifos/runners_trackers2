@@ -2,79 +2,11 @@
   "weights": {
     "momentum": 0.0492,
     "volume": 0.0492,
-    "liquidity": 0.4431,
-    "social": 0.4091,
+    "liquidity": 0.4432,
+    "social": 0.409,
     "freshness": 0.0492
   },
   "observations": [
-    {
-      "mint": "gHZhqEnFnitWCJ1MA2i9BzqTReFMhsGmbdL17xypump",
-      "symbol": "SWJ",
-      "return_pct": -50.1,
-      "parts": {
-        "momentum": 40.0,
-        "volume": 53.7,
-        "liquidity": 47.2,
-        "social": 45.0,
-        "freshness": 100.0,
-        "kol_multiplier": 1.0,
-        "trust_factor": 1.0
-      },
-      "score": 48.89,
-      "kol_buyers": 0,
-      "delisted": false
-    },
-    {
-      "mint": "CUg7AzWL5p8imZVqqdjEPgRhUsXAkBMW5JxkSJ9fpump",
-      "symbol": "Huss",
-      "return_pct": -25.9,
-      "parts": {
-        "momentum": 23.1,
-        "volume": 53.5,
-        "liquidity": 45.5,
-        "social": 45.0,
-        "freshness": 70.0,
-        "kol_multiplier": 1.0,
-        "trust_factor": 1.0
-      },
-      "score": 45.81,
-      "kol_buyers": 0,
-      "delisted": false
-    },
-    {
-      "mint": "8SacNb6sgiAcscRe4m915B6nL9XX55dk8FS7L532pump",
-      "symbol": "AI",
-      "return_pct": -56.1,
-      "parts": {
-        "momentum": 12.9,
-        "volume": 52.4,
-        "liquidity": 38.8,
-        "social": 45.0,
-        "freshness": 100.0,
-        "kol_multiplier": 1.0,
-        "trust_factor": 0.8
-      },
-      "score": 35.84,
-      "kol_buyers": 0,
-      "delisted": false
-    },
-    {
-      "mint": "ApZuxdpzMrbEYTGEzeY9afh5pj9d6qPRJCTgQYiipbKg",
-      "symbol": "CYBERLEEK",
-      "return_pct": -39.2,
-      "parts": {
-        "momentum": 15.7,
-        "volume": 55.3,
-        "liquidity": 75.2,
-        "social": 0.0,
-        "freshness": 20.0,
-        "kol_multiplier": 1.0,
-        "trust_factor": 0.9
-      },
-      "score": 34.59,
-      "kol_buyers": 0,
-      "delisted": false
-    },
     {
       "mint": "Cc5aMEFwovjGpETSqW64sXLW1NnUbVei8D4TagRcpump",
       "symbol": "CATMARIO",
@@ -10206,26 +10138,94 @@
       "score": 42.46,
       "kol_buyers": 0,
       "delisted": false
+    },
+    {
+      "mint": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
+      "symbol": "$1",
+      "return_pct": -34.7,
+      "parts": {
+        "momentum": 23.2,
+        "volume": 53.3,
+        "liquidity": 71.5,
+        "social": 80.0,
+        "freshness": 20.0,
+        "kol_multiplier": 1.0,
+        "trust_factor": 0.9
+      },
+      "score": 65.02,
+      "kol_buyers": 0,
+      "delisted": false
+    },
+    {
+      "mint": "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump",
+      "symbol": "ZANT",
+      "return_pct": -99.8,
+      "parts": {
+        "momentum": 75.7,
+        "volume": 61.4,
+        "liquidity": 54.8,
+        "social": 65.0,
+        "freshness": 60.0,
+        "kol_multiplier": 1.0,
+        "trust_factor": 1.0
+      },
+      "score": 60.57,
+      "kol_buyers": 0,
+      "delisted": false
+    },
+    {
+      "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "symbol": "ZOGE",
+      "return_pct": 1.7,
+      "parts": {
+        "momentum": 2.3,
+        "volume": 22.7,
+        "liquidity": 54.4,
+        "social": 70.0,
+        "freshness": 40.0,
+        "kol_multiplier": 1.0,
+        "trust_factor": 0.9
+      },
+      "score": 50.89,
+      "kol_buyers": 0,
+      "delisted": false
+    },
+    {
+      "mint": "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump",
+      "symbol": "DEXDATA",
+      "return_pct": -21.3,
+      "parts": {
+        "momentum": 12.7,
+        "volume": 34.9,
+        "liquidity": 40.4,
+        "social": 0.0,
+        "freshness": 40.0,
+        "kol_multiplier": 1.0,
+        "trust_factor": 0.9
+      },
+      "score": 19.57,
+      "kol_buyers": 0,
+      "delisted": false
     }
   ],
-  "runs": 238,
+  "runs": 239,
   "calibrated": true,
   "sample_size": 600,
   "stats": {
     "n": 600,
-    "median_return": -28.1,
-    "hit_rate": 21.5,
+    "median_return": -28.0,
+    "hit_rate": 21.7,
     "big_win_rate": 2.0,
     "rug_rate": 0.0,
     "kol_median": null,
     "kol_n": 4
   },
-  "updated_at": "2026-12-27T12:40:27.504402+00:00",
+  "updated_at": "2026-12-27T23:34:10.252629+00:00",
   "correlations": {
-    "momentum": -0.321,
-    "volume": -0.16,
-    "liquidity": 0.219,
-    "social": 0.043,
+    "momentum": -0.325,
+    "volume": -0.163,
+    "liquidity": 0.217,
+    "social": 0.038,
     "freshness": -0.376
   }
 }
