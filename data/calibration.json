@@ -2,8 +2,8 @@
   "weights": {
     "momentum": 0.0501,
     "volume": 0.0501,
-    "liquidity": 0.4509,
-    "social": 0.3988,
+    "liquidity": 0.4512,
+    "social": 0.3984,
     "freshness": 0.0501
   },
   "observations": [
@@ -10208,7 +10208,7 @@
       "delisted": false
     }
   ],
-  "runs": 248,
+  "runs": 249,
   "calibrated": true,
   "sample_size": 600,
   "stats": {
@@ -10220,7 +10220,7 @@
     "kol_median": null,
     "kol_n": 4
   },
-  "updated_at": "2027-01-01T14:29:59.120671+00:00",
+  "updated_at": "2027-01-02T01:07:14.454954+00:00",
   "correlations": {
     "momentum": -0.228,
     "volume": -0.106,
